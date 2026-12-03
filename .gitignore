@@ -8,6 +8,9 @@ _site/
 Gemfile.lock
 vendor/
 .bundle/
+.venv-iacr/
+.iacr-browser-profile*/
+__pycache__/
 
 # macOS
 .DS_Store

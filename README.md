@@ -30,6 +30,26 @@ Then open <http://localhost:4000>.
 There are **no collections**. Every page is written by hand in `_pages/`, so
 adding a publication means editing `_pages/research.md` directly.
 
+## Local copies of IACR papers
+
+The publications page keeps its original IACR links and adds a “PDF on this
+site” link for every verified PDF under `files/iacr/`. If you add or replace
+papers manually, update those links with:
+
+```sh
+python3 scripts/sync_iacr_links.py
+```
+
+The former `sh scripts/download_iacr_papers.sh` command remains as an alias
+for link synchronization. Commit the PDFs and updated publications page to
+publish them on GitHub Pages.
+
+The other directly linked downloads are stored in `files/external/`: the
+open-access copy of the functional-encryption paper from the INESC TEC
+repository and the three public keys from keys.openpgp.org. Their original
+links remain on the site. Refresh the public-key copies if their source keys
+change.
+
 ## Design system
 
 Tokens live in [`_sass/_tokens.scss`](_sass/_tokens.scss) as CSS custom

@@ -80,6 +80,12 @@
   text-decoration-color: currentColor;
 }
 
+.pub__local {
+  font-family: var(--font-sans);
+  font-size: var(--step--1);
+  width: fit-content;
+}
+
 /* Venue set in small caps — the typographic convention for a citation
    line, and it distinguishes the venue without another colour. */
 .pub__venue {
@@ -129,6 +135,12 @@
   font-family: var(--font-sans);
   font-size: var(--step--1);
   color: var(--ink-muted);
+}
+
+.entry__download {
+  font-family: var(--font-sans);
+  font-size: var(--step--1);
+  width: fit-content;
 }
 
 /* Inline comma-separated link runs, e.g. the co-author list or slide sets.
