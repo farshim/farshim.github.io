@@ -41,16 +41,11 @@ author_profile: true
     <a class="pub__title" href="{{ '/files/every-draw-counts-stms-2026.pdf' | relative_url }}">Every Draw Counts: Implementing and Formally Verifying Modular, Adaptively Secure Stake-Based Threshold Multisignatures</a>
     <span class="pub__venue">Preprint, 2026</span>
   </li>
-</ul>
-
-<h2 class="section-title">In submission</h2>
-
-<ul class="pubs">
   <li class="pub">
     <span class="pub__authors">Pooya Farshim, Martti Karvonen, Andre Knispel, Markulf Kohlweiss, and Philip Wadler</span>
     <a class="pub__title" href="https://eprint.iacr.org/2026/1605.pdf">UC, Categorically: Rigorous Diagrammatic Proofs</a>
     <a class="pub__local pub__iacr-copy" href="{{ "/files/iacr/2026-1605.pdf" | relative_url }}">PDF on this site</a>
-    <span class="pub__venue">In submission, 2026</span>
+    <span class="pub__venue">Preprint, 2026</span>
   </li>
 </ul>
 
