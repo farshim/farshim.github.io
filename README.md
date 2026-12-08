@@ -40,9 +40,8 @@ papers manually, update those links with:
 python3 scripts/sync_iacr_links.py
 ```
 
-The former `sh scripts/download_iacr_papers.sh` command remains as an alias
-for link synchronization. Commit the PDFs and updated publications page to
-publish them on GitHub Pages.
+Commit the PDFs and the updated publications page to publish them on GitHub
+Pages.
 
 The other directly linked downloads are stored in `files/external/`: the
 open-access copy of the functional-encryption paper from the INESC TEC

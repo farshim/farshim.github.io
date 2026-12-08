@@ -44,6 +44,7 @@ exclude:
   - vendor
   - .sass-cache
   - .jekyll-cache
+  - scripts
 
 encoding     : "utf-8"
 markdown     : kramdown
