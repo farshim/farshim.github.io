@@ -207,3 +207,8 @@
 
 .lede p + p { margin-block-start: var(--space-4); }
 .lede p + ul { margin-block-start: var(--space-3); }
+
+/* Topic list in the lede: one short line per item, so the items sit closer
+   together than the default list spacing and read as a single group. */
+.lede li + li { margin-block-start: var(--space-1); }
+.lede li::marker { color: var(--ink-faint); }

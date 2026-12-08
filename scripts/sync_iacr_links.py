@@ -54,7 +54,7 @@ def main():
             updated.append(
                 f'{match.group("indent")}<a class="pub__local pub__iacr-copy" '
                 f'href="{{{{ "/files/iacr/{name}" | relative_url }}}}">'
-                'PDF on this site</a>\n'
+                'on-site pdf</a>\n'
             )
             linked += 1
     result = "".join(updated)

@@ -32,8 +32,8 @@ adding a publication means editing `_pages/research.md` directly.
 
 ## Local copies of IACR papers
 
-The publications page keeps its original IACR links and adds a “PDF on this
-site” link for every verified PDF under `files/iacr/`. If you add or replace
+The publications page keeps its original IACR links and adds an “on-site
+pdf” link for each verified PDF under `files/iacr/`. If you add or replace
 papers manually, update those links with:
 
 ```sh
