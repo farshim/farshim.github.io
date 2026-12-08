@@ -8,24 +8,24 @@ author_profile: true
 <div class="lede">
   <p>
     My research is focused on the foundational security and practical
-    implementation of cryptographic protocols within blockchain technologies. I
+    implementation of cryptographic protocols within <em>blockchain</em> technologies. I
     design and formally analyse composable protocols for decentralized systems,
-    from scaling solutions such as ZK and optimistic <em>rollups</em>, through
-    cross-chain <em>interoperability</em>, to mechanisms for on-chain
-    governance and <em>voting</em>.
+    from scaling solutions such as ZK and optimistic rollups, through
+    cross-chain interoperability, to mechanisms for on-chain
+    governance and voting.
   </p>
 
   <p>
-    A central thread of my work is the use of formal methods in cryptography.
+    A central thread of my work is the use of <em>formal methods</em> in <em>cryptography</em>.
     I am interested in verifying protocols and their security proofs with
-    techniques and tools such as <em>model checking</em> and the <em>EasyCrypt</em> proof
+    techniques and tools such as model checking and the EasyCrypt proof
     assistant. I also study how formal methods apply to the universal
-    composability (<em>UC</em>) framework, for example through rigorous
+    composability (UC) framework, for example through rigorous
     diagrammatic proofs.
   </p>
 
   <p>
-    My interests also cover <em>core cryptographic primitives</em>
+    My interests also cover core cryptographic primitives
     (e.g., memory-hard functions, authenticated encryption, and block ciphers) and
     cutting-edge functionalities like homomorphic and functional encryption.
   </p>
