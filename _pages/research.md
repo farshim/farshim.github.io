@@ -36,7 +36,7 @@ author_profile: true
   <li class="pub">
     <span class="pub__authors">Wuyunsiqin, Pyrros Chaidos, Pooya Farshim, Denis Firsov, Jia Liu, Raphael Toledo, and Bingsheng Zhang</span>
     <a class="pub__title" href="https://eprint.iacr.org/2026/3186.pdf">Every Draw Counts: Implementing and Formally Verifying Modular, Adaptively Secure Stake-Based Threshold Multisignatures</a>
-    <a class="pub__local" href="{{ '/files/every-draw-counts-stms-2026.pdf' | relative_url }}">on-site pdf</a>
+    <a class="pub__local pub__iacr-copy" href="{{ "/files/iacr/2026-3186.pdf" | relative_url }}">on-site pdf</a>
     <span class="pub__venue">Preprint, 2026</span>
   </li>
   <li class="pub">
