@@ -21,7 +21,7 @@ author_profile: true
     <li>Model checking and proof assistants</li>
     <li>Universal composability (UC) and diagrammatic proofs</li>
     <li>Memory-hard functions, authenticated encryption and block ciphers</li>
-    <li>Foundations of cryptography</li>
+    <li>Foundations of cryptography and idealized models</li>
   </ul>
 </div>
 
