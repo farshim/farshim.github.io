@@ -16,9 +16,12 @@ author_profile: true
   </p>
 
   <p>
-    A central thread of my work is the automated verification of protocols
-    and security proofs using formal-methods tools such as
-    <em>model checking</em>.
+    A central thread of my work is the use of formal methods in cryptography.
+    I am interested in verifying protocols and their security proofs with
+    techniques and tools such as <em>model checking</em> and the <em>EasyCrypt</em> proof
+    assistant. I also study how formal methods apply to the universal
+    composability (<em>UC</em>) framework, for example through rigorous
+    diagrammatic proofs.
   </p>
 
   <p>
