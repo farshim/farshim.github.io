@@ -39,17 +39,17 @@ author_profile: true
     <a class="pub__local pub__iacr-copy" href="{{ "/files/iacr/2026-3186.pdf" | relative_url }}">on-site pdf</a>
     <span class="pub__venue">Preprint, 2026</span>
   </li>
-  <li class="pub">
-    <span class="pub__authors">Pooya Farshim, Martti Karvonen, Andre Knispel, Markulf Kohlweiss, and Philip Wadler</span>
-    <a class="pub__title" href="https://eprint.iacr.org/2026/1605.pdf">UC, Categorically: Rigorous Diagrammatic Proofs</a>
-    <a class="pub__local pub__iacr-copy" href="{{ "/files/iacr/2026-1605.pdf" | relative_url }}">on-site pdf</a>
-    <span class="pub__venue">Preprint, 2026</span>
-  </li>
 </ul>
 
 <h2 class="section-title">Publications</h2>
 
 <ul class="pubs">
+  <li class="pub">
+    <span class="pub__authors">Pooya Farshim, Martti Karvonen, Andre Knispel, Markulf Kohlweiss, and Philip Wadler</span>
+    <a class="pub__title" href="https://eprint.iacr.org/2026/1605.pdf">UC, Categorically: Rigorous Diagrammatic Proofs</a>
+    <a class="pub__local pub__iacr-copy" href="{{ "/files/iacr/2026-1605.pdf" | relative_url }}">on-site pdf</a>
+    <span class="pub__venue">IEEE Computer Security Foundations Symposium, CSF 2027 (to appear)</span>
+  </li>
   <li class="pub">
     <span class="pub__authors">Pyrros Chaidos, Pooya Farshim, Denis Firsov, Dimitar Jetchev, Aggelos Kiayias, Markulf Kohlweiss, and Anca Nitulescu</span>
     <a class="pub__title" href="https://eprint.iacr.org/2026/292.pdf">Crossing with Confidence: Formal Analysis and Model Checking of Blockchain Bridges</a>
