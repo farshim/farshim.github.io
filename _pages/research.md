@@ -48,7 +48,7 @@ author_profile: true
     <span class="pub__authors">Pooya Farshim, Martti Karvonen, Andre Knispel, Markulf Kohlweiss, and Philip Wadler</span>
     <a class="pub__title" href="https://eprint.iacr.org/2026/1605.pdf">UC, Categorically: Rigorous Diagrammatic Proofs</a>
     <a class="pub__local pub__iacr-copy" href="{{ "/files/iacr/2026-1605.pdf" | relative_url }}">on-site pdf</a>
-    <span class="pub__venue">IEEE Computer Security Foundations Symposium, CSF 2027 (to appear)</span>
+    <span class="pub__venue">IEEE Computer Security Foundations Symposium, CSF 2027</span>
   </li>
   <li class="pub">
     <span class="pub__authors">Pyrros Chaidos, Pooya Farshim, Denis Firsov, Dimitar Jetchev, Aggelos Kiayias, Markulf Kohlweiss, and Anca Nitulescu</span>
