@@ -34,6 +34,12 @@ author_profile: true
 
 <ul class="pubs">
   <li class="pub">
+    <span class="pub__authors">Jesse Sigal, Danel Ahman, Pooya Farshim, Dylan Kerr, Markulf Kohlweiss, Sam Lindley, and Sabine Oechsner</span>
+    <a class="pub__title" href="https://arxiv.org/pdf/2612.28785">UCFX: Effects and Handlers for Universal Composability</a>
+    <a class="pub__local pub__arxiv-copy" href="{{ "/files/arxiv/2612.28785.pdf" | relative_url }}">on-site pdf</a>
+    <span class="pub__venue">Preprint, 2026</span>
+  </li>
+  <li class="pub">
     <span class="pub__authors">Wuyunsiqin, Pyrros Chaidos, Pooya Farshim, Denis Firsov, Jia Liu, Raphael Toledo, and Bingsheng Zhang</span>
     <a class="pub__title" href="https://eprint.iacr.org/2026/3186.pdf">Every Draw Counts: Implementing and Formally Verifying Modular, Adaptively Secure Stake-Based Threshold Multisignatures</a>
     <a class="pub__local pub__iacr-copy" href="{{ "/files/iacr/2026-3186.pdf" | relative_url }}">on-site pdf</a>
@@ -336,6 +342,7 @@ author_profile: true
 <h2 class="section-title">Co-authors</h2>
 
 <p class="inline-links">
+  Danel Ahman,
   Martin R. Albrecht (3),
   Joël Alwen,
   Miguel Ambrona,
@@ -373,18 +380,21 @@ author_profile: true
   Dennis Hofheinz (2),
   Dimitar Jetchev,
   Martti Karvonen,
+  Dylan Kerr,
   Louiza Khati (2),
   Aggelos Kiayias (2),
   Andre Knispel,
-  Markulf Kohlweiss (4),
+  Markulf Kohlweiss (5),
   Enrique Larraia (2),
   Benoît Libert,
+  Sam Lindley,
   Jia Liu,
   Mohammad Mahmoody,
   John Malone-Lee (2),
   Sogol Mazaheri (2),
   Arno Mittelbach (3),
   Anca Nitulescu,
+  Sabine Oechsner,
   Adam O'Neill,
   Claudio Orlandi,
   Alain Passelègue,
@@ -396,6 +406,7 @@ author_profile: true
   Răzvan Roşie,
   Yannick Seurin,
   Siamak F. Shahandashti,
+  Jesse Sigal,
   Nigel P. Smart (2),
   Karl Southern (2),
   Martijn Stam,
