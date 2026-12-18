@@ -1,0 +1,7 @@
+# All crawlers and AI agents may fetch each page and file on this site,
+# including the paper PDFs under /files/. A list of the papers with links
+# to their PDFs is at /llms.txt.
+User-agent: *
+Allow: /
+
+Sitemap: https://farshim.github.io/sitemap.xml

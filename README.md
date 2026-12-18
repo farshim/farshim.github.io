@@ -28,7 +28,9 @@ Then open <http://localhost:4000>.
 | `_data/navigation.yml` | Main nav. `url` must match the target page's `permalink`. |
 
 There are **no collections**. Every page is written by hand in `_pages/`, so
-adding a publication means editing `_pages/research.md` directly.
+adding a publication means editing `_pages/research.md` directly. Update the
+co-author list at the end of that page as well: the number in parentheses
+counts the joint papers.
 
 ## Local copies of IACR papers
 
@@ -48,6 +50,24 @@ open-access copy of the functional-encryption paper from the INESC TEC
 repository and the three public keys from keys.openpgp.org. Their original
 links remain on the site. Refresh the public-key copies if their source keys
 change.
+
+arXiv preprints are stored as `files/arxiv/<id>.pdf`. Their on-site link
+uses the class `pub__arxiv-copy`, which `sync_iacr_links.py` leaves alone.
+
+## Access for AI agents
+
+`robots.txt` allows all crawlers, AI agents included, to fetch each page and
+file. `llms.txt` lists the papers with absolute links to their on-site PDFs.
+After adding or changing a paper, run
+
+```sh
+python3 scripts/build_paper_index.py
+```
+
+It checks that each on-site PDF link in `_pages/` points to a PDF in the
+repository and rewrites `llms.txt`. If a link is broken, it lists the link,
+exits with status 1 and leaves `llms.txt` unchanged. Commit `llms.txt`
+together with the publications page.
 
 ## Design system
 
