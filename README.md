@@ -28,9 +28,7 @@ Then open <http://localhost:4000>.
 | `_data/navigation.yml` | Main nav. `url` must match the target page's `permalink`. |
 
 There are **no collections**. Every page is written by hand in `_pages/`, so
-adding a publication means editing `_pages/research.md` directly. Update the
-co-author list at the end of that page as well: the number in parentheses
-counts the joint papers.
+adding a publication means editing `_pages/research.md` directly.
 
 ## Local copies of IACR papers
 

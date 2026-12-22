@@ -23,7 +23,7 @@
   color: var(--ink);
 }
 
-/* Section headings inside a page, e.g. "Publications", "Co-authors". */
+/* Section headings inside a page, e.g. "Preprints", "Publications". */
 .section-title {
   font-size: var(--step-1);
   margin-block: var(--space-8) var(--space-5);
@@ -100,7 +100,7 @@
 .pub__venue + .pub__venue { margin-block-start: calc(-1 * var(--space-1)); }
 
 /* ==========================================================================
-   Generic entry list — teaching, service, co-authors
+   Generic entry list — teaching, service
    ========================================================================== */
 
 .entries {
@@ -141,13 +141,6 @@
   font-family: var(--font-sans);
   font-size: var(--step--1);
   width: fit-content;
-}
-
-/* Inline comma-separated link runs, e.g. the co-author list or slide sets.
-   Wrapping is handled by the browser; no <br> or &nbsp; padding. */
-.inline-links {
-  max-width: var(--measure);
-  color: var(--ink-muted);
 }
 
 /* Year-grouped service entries. */
